@@ -1,0 +1,29 @@
+{
+  "packName": "Test Pack",
+  "totalCards": 11,
+  "rarityOdds": {
+    "common": {
+      "probability": 0.65
+    },
+    "uncommon": {
+      "probability": 0.25
+    },
+    "rare": {
+      "probability": 0.08
+    },
+    "ultra_rare": {
+      "probability": 0.015
+    },
+    "secret_rare": {
+      "probability": 0.004
+    },
+    "legendary": {
+      "probability": 0.001
+    }
+  },
+  "guarantees": {
+    "common": 6,
+    "uncommon": 3,
+    "rare_or_higher": 1
+  }
+}
